@@ -17,7 +17,7 @@ logger = get_logger(__name__)
 async def lifespan(app: FastAPI):
     # Startup: initialise the shared HandTracker (static_image_mode=True for REST uploads)
     logger.info("Starting up Gesture Control API...")
-    app.state.tracker = HandTracker(static_image_mode=True)
+    app.state.tracker = HandTracker()
     yield
     # Shutdown: release MediaPipe resources
     logger.info("Shutting down Gesture Control API...")
