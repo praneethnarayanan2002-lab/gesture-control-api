@@ -1,0 +1,110 @@
+.card {
+  padding: 28px 24px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  transition: box-shadow 0.5s ease;
+}
+
+/* Aura glow — inset ring that lights up per gesture */
+.aura_fire   { box-shadow: inset 0 0 70px rgba(255,  69,   0, 0.18), 0 0 40px rgba(255, 69,  0, 0.08); }
+.aura_water  { box-shadow: inset 0 0 70px rgba(  0, 180, 216, 0.18), 0 0 40px rgba(  0,180,216, 0.08); }
+.aura_purple { box-shadow: inset 0 0 70px rgba(167, 139, 250, 0.18), 0 0 40px rgba(167,139,250, 0.08); }
+.aura_gold   { box-shadow: inset 0 0 70px rgba(255, 215,   0, 0.18), 0 0 40px rgba(255,215,  0, 0.08); }
+
+/* Emoji */
+.emoji {
+  font-size: 74px;
+  line-height: 1;
+  display: block;
+  filter: drop-shadow(0 0 0px transparent);
+  transition: filter 0.4s;
+  user-select: none;
+}
+.aura_fire   .emoji { filter: drop-shadow(0 0 18px rgba(255, 100, 0, 0.6)); }
+.aura_water  .emoji { filter: drop-shadow(0 0 18px rgba(  0, 200,230, 0.6)); }
+.aura_purple .emoji { filter: drop-shadow(0 0 18px rgba(167, 139,250, 0.6)); }
+.aura_gold   .emoji { filter: drop-shadow(0 0 18px rgba(255, 215,  0, 0.6)); }
+
+.pop { animation: pop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1); }
+@keyframes pop {
+  0%   { transform: scale(0.65); }
+  60%  { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+
+/* Gesture name */
+.name {
+  margin-top: 16px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: color 0.4s, text-shadow 0.4s;
+  color: rgba(255, 255, 255, 0.2);
+}
+.name_none    { color: rgba(255,255,255,0.2); }
+.name_unknown { color: rgba(255,255,255,0.3); }
+.name_fist       { color: #ff5520; text-shadow: 0 0 28px rgba(255, 69, 0, 0.7); }
+.name_open_palm  { color: #00c8e8; text-shadow: 0 0 28px rgba(0, 180, 216, 0.7); }
+.name_peace      { color: #b79aff; text-shadow: 0 0 28px rgba(167,139,250, 0.7); }
+.name_3_fingers  { color: #ffd700; text-shadow: 0 0 28px rgba(255,215,  0, 0.7); }
+
+/* Action pill */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 8px 20px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  border: 1px solid;
+  transition: all 0.4s;
+}
+.pill_muted  { background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.1);  color: rgba(255,255,255,0.3); }
+.pill_fire   { background: rgba(255, 69,  0, 0.14); border-color: rgba(255, 69,  0, 0.4); color: #ff9050; }
+.pill_water  { background: rgba(  0,180,216, 0.14); border-color: rgba(  0,180,216, 0.4); color: #40d0f0; }
+.pill_purple { background: rgba(167,139,250, 0.14); border-color: rgba(167,139,250, 0.4); color: #b79aff; }
+.pill_gold   { background: rgba(255,215,  0, 0.14); border-color: rgba(255,215,  0, 0.4); color: #ffd740; }
+
+/* Confidence bar */
+.confWrap { margin-top: 20px; }
+.confRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: rgba(255,255,255,0.3);
+  margin-bottom: 6px;
+}
+.track {
+  height: 4px;
+  border-radius: 99px;
+  background: rgba(255,255,255,0.08);
+  overflow: hidden;
+}
+.fill {
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, #0077b6, #00b4d8, #ff8c00);
+  transition: width 0.4s ease;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  font-size: 11px;
+  color: rgba(255,255,255,0.25);
+}
+.stats b { color: rgba(255,255,255,0.5); }

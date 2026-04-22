@@ -1,0 +1,44 @@
+.card {
+  padding: 20px 24px;
+  border-radius: 24px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.heading {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.35);
+  margin-bottom: 14px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  font-size: 13px;
+}
+.row:last-child { border-bottom: none; }
+
+.left { display: flex; align-items: center; gap: 10px; }
+.emo  { font-size: 20px; }
+.label { color: rgba(255,255,255,0.7); font-weight: 500; }
+
+.pill {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  text-transform: uppercase;
+}
+.pill_fire   { background: rgba(255, 69,  0, 0.2); color: #ff9050; }
+.pill_water  { background: rgba(  0,180,216, 0.2); color: #40d0f0; }
+.pill_purple { background: rgba(167,139,250, 0.2); color: #b79aff; }
+.pill_gold   { background: rgba(255,215,  0, 0.2); color: #ffd740; }
